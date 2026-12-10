@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "telegramId": "8002680726",
+    "telegramUsername": "@Maklo_hacker",
+    "username": "contoh",
+    "password": "contoh1",
+    "role": "full_up",
+    "expiredDate": "9999-12-31",
+    "uid": "f5077073f600ade4065f0f0988254126"
+  }
+]
