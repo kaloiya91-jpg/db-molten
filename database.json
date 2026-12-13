@@ -8,5 +8,12 @@
     "expiredDate": "9999-12-31",
     "uid": "",
     "lastSend": 1797060134010
+  },
+  {
+    "username": "Contoh",
+    "password": "14253",
+    "role": "full_up",
+    "expiredDate": "2027-01-12",
+    "uid": "1ca98a5b1487380f27aeff9868c39362"
   }
 ]
